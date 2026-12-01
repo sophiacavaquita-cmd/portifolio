@@ -1,0 +1,138 @@
+﻿<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f1e9">
+  <title>Sophia Cavaquita | Jornalismo</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f4f1e9;
+      --ink: #102b3a;
+      --muted: #43574f;
+      --accent: #526b3b;
+      --line: #c5cbbd;
+      --card: #fffdf8;
+      --serif: Georgia, 'Times New Roman', serif;
+      --sans: Arial, Helvetica, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); line-height: 1.65; }
+    a { color: inherit; }
+    a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+    .skip-link { position: absolute; top: -5rem; left: 1rem; z-index: 5; padding: .7rem 1rem; background: var(--ink); color: white; }
+    .skip-link:focus { top: 1rem; }
+    .wrap { width: min(1120px, calc(100% - 3rem)); margin-inline: auto; }
+    header { border-bottom: 1px solid var(--line); }
+    .topbar { min-height: 86px; display: flex; align-items: center; justify-content: space-between; gap: 2rem; }
+    .brand { color: var(--ink); font-family: var(--serif); font-size: 1.3rem; font-weight: 700; text-decoration: none; }
+    nav { display: flex; flex-wrap: wrap; gap: clamp(.8rem, 2.4vw, 2rem); }
+    nav a { font-size: .9rem; font-weight: 700; text-decoration: none; }
+    nav a:hover { color: var(--accent); }
+    .hero { padding: clamp(4rem, 10vw, 8rem) 0 clamp(4rem, 8vw, 6.5rem); }
+    .eyebrow { margin: 0 0 1rem; color: var(--accent); font-size: .78rem; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; }
+    h1, h2, h3 { font-family: var(--serif); line-height: 1.12; }
+    h1 { max-width: 850px; margin: 0; font-size: clamp(3.2rem, 9vw, 7rem); letter-spacing: -.055em; }
+    .hero-subtitle { margin: 1.2rem 0 0; color: var(--muted); font-size: clamp(1rem, 2vw, 1.25rem); }
+    section { padding: clamp(3.5rem, 7vw, 6rem) 0; border-top: 1px solid var(--line); }
+    .section-heading { display: grid; grid-template-columns: 1fr 2fr; gap: 2rem; margin-bottom: 2.5rem; }
+    .section-heading h2 { margin: 0; font-size: clamp(2.3rem, 5vw, 3.7rem); letter-spacing: -.035em; }
+    .section-heading p { max-width: 680px; margin: .3rem 0 0; color: var(--muted); font-size: 1.08rem; }
+    .work-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.4rem; }
+    .work-card { overflow: hidden; background: var(--card); border: 1px solid var(--line); }
+    .work-card img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; background: #d9ddd8; }
+    .work-copy { padding: 1.4rem 1.5rem 1.5rem; }
+    .work-copy h3 { margin: 0 0 .7rem; font-size: clamp(1.35rem, 2.5vw, 1.8rem); }
+    .work-copy p { margin: 0 0 1.1rem; color: var(--muted); }
+    .work-link { display: inline-flex; align-items: center; gap: .5rem; color: var(--accent); font-weight: 800; text-decoration-thickness: 1px; text-underline-offset: .22em; }
+    .work-link::after { content: '↗'; font-size: 1.1em; }
+    .skills { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 3rem; margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+    .skills li { padding: 1.15rem 0; border-bottom: 1px solid var(--line); font-family: var(--serif); font-size: clamp(1.15rem, 2vw, 1.45rem); }
+    #contato { min-height: 230px; }
+    footer { padding: 1.5rem 0 2rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .88rem; }
+    @media (max-width: 700px) {
+      .wrap { width: min(100% - 2rem, 540px); }
+      .topbar { align-items: flex-start; flex-direction: column; justify-content: center; gap: .6rem; padding: 1rem 0; }
+      nav { gap: .65rem 1.1rem; }
+      nav a { font-size: .85rem; }
+      .section-heading { grid-template-columns: 1fr; gap: .7rem; }
+      .work-grid, .skills { grid-template-columns: 1fr; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header>
+    <div class="wrap topbar">
+      <a class="brand" href="#inicio">Sophia Cavaquita</a>
+      <nav aria-label="Menu principal">
+        <a href="#sobre">Sobre</a>
+        <a href="#trabalhos">Trabalhos</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+  <main id="conteudo">
+    <div class="wrap">
+      <section class="hero" id="inicio" aria-labelledby="titulo-principal" style="border-top:0">
+        <p class="eyebrow">Portfólio</p>
+        <h1 id="titulo-principal">Sophia Cavaquita</h1>
+        <p class="hero-subtitle">Estudante de Jornalismo na ESPM-SP</p>
+      </section>
+      <section id="sobre" aria-labelledby="titulo-sobre">
+        <div class="section-heading">
+          <h2 id="titulo-sobre">Sobre</h2>
+          <p>Sou estudante do 4º semestre de Jornalismo na ESPM-SP e acredito no poder da comunicação como ferramenta de transformação, conexão e disseminação do conhecimento. Vejo no Jornalismo a oportunidade de contar histórias, ouvir diferentes perspectivas e dar voz e visibilidade a pessoas e histórias que muitas vezes passam despercebidas. Curiosa e sempre disposta a aprender, busco ampliar meus conhecimentos, manter-me informada e transformar ideias em iniciativas concretas</p>
+        </div>
+      </section>
+      <section id="trabalhos" aria-labelledby="titulo-trabalhos">
+        <div class="section-heading">
+          <h2 id="titulo-trabalhos">Trabalhos</h2>
+        </div>
+        <div class="work-grid">
+          <article class="work-card">
+            <img src="Imagens/trabalho1.jpg" alt="Imagem do trabalho Jogada da Semana">
+            <div class="work-copy"><h3>Jogada da Semana - BRASIL JOGA MAL E PERDE PARA A FRANÇA; FINAIS DA REPESCAGEM</h3><p>BRASIL JOGA MAL E PERDE PARA A FRANÇA; FINAIS DA REPESCAGEM</p><a class="work-link" href="https://www.youtube.com/live/BEgz7XvzkiE?si=-36twFiGEjrgRgcc" target="_blank" rel="noopener noreferrer">Acessar trabalho<span class="sr-only">: Jogada da Semana</span></a></div>
+          </article>
+          <article class="work-card">
+            <img src="Imagens/trabalho2.jpg" alt="Imagem do trabalho Paróquia Imaculada Conceição: Fé e História no Coração da Bela Vista">
+            <div class="work-copy"><h3>Paróquia Imaculada Conceição: Fé e História no Coração da Bela Vista</h3><p>Paróquia Imaculada Conceição: Fé e História no Coração da Bela Vista</p><a class="work-link" href="https://jornalismosp.espm.edu.br/paroquia-imaculada-conceicao-fe-e-historia-no-coracao-da-bela-vista/" target="_blank" rel="noopener noreferrer">Acessar trabalho<span class="sr-only">: Paróquia Imaculada Conceição</span></a></div>
+          </article>
+          <article class="work-card">
+            <img src="Imagens/trabalho3.jpg" alt="Imagem do trabalho Alunos de Jornalismo visitam redação da CBN">
+            <div class="work-copy"><h3>Alunos de Jornalismo visitam redação da CBN</h3><p>Alunos de Jornalismo visitam redação da CBN</p><a class="work-link" href="https://jornalismosp.espm.edu.br/alunos-de-jornalismo-visitam-redacao-da-cbn/" target="_blank" rel="noopener noreferrer">Acessar trabalho<span class="sr-only">: Alunos de Jornalismo visitam redação da CBN</span></a></div>
+          </article>
+          <article class="work-card">
+            <img src="Imagens/trabalho4.jpg.png" alt="Imagem do trabalho Cobertura Experimental da Copa do Mundo">
+            <div class="work-copy"><h3>Cobertura Experimental da Copa do Mundo</h3><p>Cobertura Experimental da Copa do Mundo</p><a class="work-link" href="https://www.youtube.com/live/9PNGC-KcPa0?si=0LmD4yHXkBRMVqLJ" target="_blank" rel="noopener noreferrer">Acessar trabalho<span class="sr-only">: Cobertura Experimental da Copa do Mundo</span></a></div>
+          </article>
+        </div>
+      </section>
+      <section id="habilidades" aria-labelledby="titulo-habilidades">
+        <div class="section-heading"><h2 id="titulo-habilidades">Habilidades</h2></div>
+        <ul class="skills">
+          <li>Comunicação escrita e verbal</li>
+          <li>Redação de textos</li>
+          <li>Organização e gestão de informações</li>
+          <li>Trabalho em equipe</li>
+          <li>Criatividade e resolução de problemas</li>
+          <li>Planejamento e organização de projetos</li>
+          <li>Adaptabilidade e flexibilidade</li>
+        </ul>
+      </section>
+      <section id="contato" aria-labelledby="titulo-contato">
+        <div class="section-heading"><h2 id="titulo-contato">Contato</h2><p><a href="mailto:sophiacavaquita@gmail.com">sophiacavaquita@gmail.com</a></p></div>
+      </section>
+    </div>
+  </main>
+  <footer><div class="wrap">Portfólio</div></footer>
+  <style>.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }</style>
+</body>
+</html>
+
+
+
